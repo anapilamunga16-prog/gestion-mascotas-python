@@ -36,7 +36,7 @@ python programacion_poo/main.py
 
 ## Reflexión
 
-En el programa tradicional, los datos y las funciones están separados. El nombre, la especie y la edad son variables independientes que se deben pasar como parámetros a la función que los muestra. Para un problema tan pequeño, esta forma es directa y fácil de seguir, pero con más mascotas habría que manejar más variables y cuidar que no se mezclen sus datos.
+En el programa tradicional, los datos y las funciones están separados. El nombre de la mascota, la especie y la edad son variables independientes que se deben pasar como parámetros. Para un problema tan pequeño, esta forma es directa y fácil de seguir, pero con más mascotas habría que manejar más variables y cuidar que no se mezclen sus datos.
 
 En el programa orientado a objetos, la clase `Mascota` reúne los datos y las acciones. Cada objeto conserva sus propios atributos, por lo que `mascota1` y `mascota2` usan los mismos métodos sin confundir su información. También se aplica la abstracción, porque la clase incluye solo lo que el sistema necesita de una mascota real.
 
