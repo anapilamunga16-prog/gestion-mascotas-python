@@ -4,7 +4,7 @@
 
 **Carrera:** Tecnologías de la Información  
 
-**Nivel:**Segundo 
+**Nivel:** Segundo 
 
 **Docente:** Ing. Edwin Fernández 
 
