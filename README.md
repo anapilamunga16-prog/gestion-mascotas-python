@@ -41,8 +41,8 @@ python programacion_poo/main.py
 
 ## Reflexión
 
-En el programa tradicional, los datos y las funciones están separados. El nombre de la mascota, la especie y la edad son variables independientes que se deben pasar como parámetros. Para un problema tan pequeño, esta forma es directa y fácil de seguir, pero con más mascotas habría que manejar más variables y cuidar que no se mezclen sus datos.
+Me resultó más fácil entender el programa orientado a objetos, porque solicita los datos en orden, como mascota 1 y mascota 2, y al final indica qué sonido hace cada animal.
 
-En el programa orientado a objetos, la clase `Mascota` reúne los datos y las acciones. Cada objeto conserva sus propios atributos, por lo que `mascota1` y `mascota2` usan los mismos métodos sin confundir su información. También se aplica la abstracción, porque la clase incluye solo lo que el sistema necesita de una mascota real.
+Noté que ambos programas solicitan los mismos datos: nombre, especie y edad. La diferencia es que el programa tradicional registra una mascota y muestra su información, mientras que el de POO devuelve más resultados, porque crea dos objetos de la clase `Mascota` y cada uno ejecuta los métodos `mostrar_informacion()` y `hacer_sonido()`.
 
-La POO requirió más estructura inicial, con una clase y dos archivos. A cambio, agregar otra mascota solo requiere crear otro objeto, y un cambio en su comportamiento se hace en un solo lugar. Por eso, la Programación Tradicional resulta práctica para programas cortos, mientras que la POO facilita organizar, reutilizar y ampliar sistemas más grandes.
+Si tuviera que registrar muchas mascotas, usaría la Programación Orientada a Objetos, porque es más organizada: los datos y las acciones de cada mascota están juntos en una misma clase.
