@@ -1,10 +1,15 @@
 # Sistema de gestión de mascotas
 
 **Estudiante:** Ana Elizabeth Pilamunga Agualsaca  
+
 **Carrera:** Tecnologías de la Información  
+
 **Nivel:**Segundo 
+
 **Docente:** Ing. Edwin Fernández 
+
 **Asignatura:** Programación Orientada a Objetos  
+
 **Tarea:** Semana 3 - Comparación entre Programación Tradicional y Programación Orientada a Objetos en Python
 
 ## Descripción de los programas
